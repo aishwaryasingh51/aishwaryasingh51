@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/ohmygodjim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cover-light.svg"><img src="assets/cover-light.svg" width="804" alt="OH MY GOD! JIM, issue no. 1: a scratchy X-eyed rabbit on a gig poster. Click for all 14 repositories."></picture></a>
+<a href="https://github.com/ohmygodjim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cover-light.svg"><img src="assets/cover-light.svg" width="804" alt="OH MY GOD! JIM, issue no. 1: a scratchy X-eyed rabbit on a gig poster. Click for all 13 repositories."></picture></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ohmygodjim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/back-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/back-light.svg"><img src="assets/back-light.svg" width="804" alt="The back page: small ads for eight more repositories."></picture></a>
+<a href="https://github.com/ohmygodjim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/back-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/back-light.svg"><img src="assets/back-light.svg" width="804" alt="The back page: small ads for seven more repositories."></picture></a>
 </p>
 
 <p align="center">
@@ -36,12 +36,12 @@
 
 <p align="center">
 <a href="https://github.com/ohmygodjim/pt-product-atlas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ad-pt-product-atlas-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ad-pt-product-atlas-light.svg"><img src="assets/ad-pt-product-atlas-light.svg" width="400" alt="pt-product-atlas: an unofficial learning guide to the ParkerTools product range"></picture></a>
-<a href="https://github.com/ohmygodjim/Viral-Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ad-viral-tracker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ad-viral-tracker-light.svg"><img src="assets/ad-viral-tracker-light.svg" width="400" alt="Viral-Tracker: a dashboard for views across YouTube, TikTok, Reddit and Instagram"></picture></a>
+<a href="https://github.com/ohmygodjim/Predict-Podcast-Listening-Time"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ad-predict-podcast-listening-time-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ad-predict-podcast-listening-time-light.svg"><img src="assets/ad-predict-podcast-listening-time-light.svg" width="400" alt="Predict-Podcast-Listening-Time: a capstone project predicting podcast listening time"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/ohmygodjim/Predict-Podcast-Listening-Time"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ad-predict-podcast-listening-time-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ad-predict-podcast-listening-time-light.svg"><img src="assets/ad-predict-podcast-listening-time-light.svg" width="400" alt="Predict-Podcast-Listening-Time: a capstone project predicting podcast listening time"></picture></a>
 <a href="https://github.com/ohmygodjim/DataAnalytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ad-dataanalytics-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ad-dataanalytics-light.svg"><img src="assets/ad-dataanalytics-light.svg" width="400" alt="DataAnalytics: coursework from a data analytics certificate"></picture></a>
+<a href="https://github.com/ohmygodjim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ad-to-let-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ad-to-let-light.svg"><img src="assets/ad-to-let-light.svg" width="400" alt="Space to let. Last tenant went private."></picture></a>
 </p>
 
 <p align="center">
