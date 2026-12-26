@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/ohmygodjim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cover-light.svg"><img src="assets/cover-light.svg" width="804" alt="OH MY GOD! JIM, issue no. 1: a scratchy X-eyed rabbit on a gig poster. Click for all 13 repositories."></picture></a>
+<a href="https://github.com/ohmygodjim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cover-light.svg"><img src="assets/cover-light.svg" width="804" alt="OH MY GOD! JIM, issue no. 1: a scratchy X-eyed rabbit on a gig poster. Click for all 14 repositories."></picture></a>
 </p>
 
 <p align="center">
@@ -18,6 +18,10 @@
 <p align="center">
 <a href="https://github.com/ohmygodjim/Marathon_Salvage_Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/marathon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/marathon-light.svg"><img src="assets/marathon-light.svg" width="400" alt="Marathon Salvage Tracker: salvage and route ranking for Marathon update 1.3.0, 54 sourced items."></picture></a>
 <a href="https://github.com/ohmygodjim/Arc-Raiders-Upgrades"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arc-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/arc-light.svg"><img src="assets/arc-light.svg" width="400" alt="Arc Raiders Upgrades: a shopping list for bench upgrades, quests and projects, 700+ items."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ohmygodjim/echo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/echo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/echo-light.svg"><img src="assets/echo-light.svg" width="804" alt="Echo: a torrent app and bar widget for Omarchy, with the engine held to the VPN."></picture></a>
 </p>
 
 <p align="center">
