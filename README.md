@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ohmygodjim/echo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/echo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/echo-light.svg"><img src="assets/echo-light.svg" width="804" alt="Echo: a torrent app and bar widget for Omarchy, with the engine held to the VPN."></picture></a>
+<a href="https://github.com/ohmygodjim/echo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/echo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/echo-light.svg"><img src="assets/echo-light.svg" width="804" alt="Echo: a Linux torrent app and bar widget, with the engine held to the VPN."></picture></a>
 </p>
 
 <p align="center">
